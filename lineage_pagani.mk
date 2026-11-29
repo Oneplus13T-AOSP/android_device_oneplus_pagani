@@ -22,8 +22,8 @@ PRODUCT_MODEL := PKX110
 PRODUCT_GMS_CLIENTID_BASE := android-oneplus
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
-    BuildDesc="qssi-user 17 CP2A.260605.016 1791369738945 release-keys" \
-    BuildFingerprint=OnePlus/PKX110/OP60F5L1:17/AP3A.240617.008/V.f7c25c_16dedc9_16ad148:user/release-keys \
+    BuildDesc="qssi-user 17 CP2A.260605.016 1794234170184 release-keys" \
+    BuildFingerprint=OnePlus/PKX110/OP60F5L1:17/AP3A.240617.008/V.e4e36c_18a0cac_188d882:user/release-keys \
     DeviceName=OP60F5L1 \
     DeviceProduct=PKX110 \
     SystemDevice=OP60F5L1 \
