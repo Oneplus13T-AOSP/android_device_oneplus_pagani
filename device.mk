@@ -64,7 +64,7 @@ $(call soong_config_set,power_libperfmgr,mode_extension_lib,//$(LOCAL_PATH):libp
 
 # Sensors
 PRODUCT_PACKAGES += \
-    sensors.oplus
+    sensors.udfps
 
 # SecureElement
 PRODUCT_PACKAGES += \
