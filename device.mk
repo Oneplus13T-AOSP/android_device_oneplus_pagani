@@ -30,6 +30,7 @@ $(call soong_config_set,surfaceflinger,frame_rate_category_min,10)
 $(call soong_config_set,surfaceflinger,arr_use_oplus_ltpo_rates,true)
 $(call soong_config_set,qtidisplay,bitclk_rate_permissive,true)
 $(call soong_config_set,surfaceflinger,vrrr_injection_mock,true)
+$(call soong_config_set_bool,surfaceflinger,supports_oplus_adfr,true)
 
 # Fingerprint
 $(call soong_config_set_bool,qtidisplay,oplus_udfps,true)
