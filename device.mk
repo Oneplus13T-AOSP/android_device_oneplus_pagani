@@ -25,6 +25,8 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
     OplusLtpo
 
+$(call soong_config_set_bool,surfaceflinger,supports_oplus_adfr,true)
+
 # Fingerprint
 $(call soong_config_set_bool,qtidisplay,oplus_udfps,true)
 
