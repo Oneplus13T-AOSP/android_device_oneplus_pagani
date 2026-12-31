@@ -24,6 +24,8 @@
 #include <linux/input.h>
 #include <android/binder_manager.h>
 
+#include "charger-cool-down.h"
+
 namespace aidl {
 namespace google {
 namespace hardware {
@@ -105,6 +107,7 @@ bool setDeviceSpecificMode(Mode type, bool enabled) {
                                << status.getDescription() << ", result: " << result;
                 }
             }
+            ::oplus::power::setChargerCoolDownActive(enabled);
             // Keep libperfmgr's INTERACTIVE hint processing active.
             return false;
         }

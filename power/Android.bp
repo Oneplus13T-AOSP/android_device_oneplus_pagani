@@ -2,6 +2,7 @@ cc_library_static {
     name: "libperfmgr-ext-pagani",
     vendor: true,
     srcs: [
+        "charger-cool-down.cpp",
         "power-mode.cpp",
     ],
     shared_libs: [
